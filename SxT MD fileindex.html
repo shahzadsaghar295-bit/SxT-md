@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>𝐒𝐏𝐀𝐑𝐑𝐎𝐖 𝒙 𝐓𝐀𝐈𝐌𝐎𝐎𝐑 𝐌𝐃 — Pairing Code</title>
+<style>
+:root{--bg:#070a14;--txt:#eef2ff;--mut:#98a4c4;--glass:rgba(18,24,46,.78);--edge:rgba(255,255,255,.14);--field:#0e1428;
+--g:#34d399;--b:#38bdf8;--y:#facc15;--r:#fb3b5c;--c1:#22d3ee;--c2:#a855f7;--c3:#f472b6;
+--clay:10px 10px 24px rgba(0,0,0,.55),-6px -6px 16px rgba(255,255,255,.05),inset 3px 3px 8px rgba(255,255,255,.1),inset -5px -5px 12px rgba(0,0,0,.35);
+--inset:inset 4px 4px 10px rgba(0,0,0,.5),inset -3px -3px 8px rgba(255,255,255,.05);--blob:.55}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{color-scheme:dark}
+body{margin:0;min-height:100vh;min-height:100dvh;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--txt);background:var(--bg);overflow-x:hidden}
+svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+button,select,a{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--c1);outline-offset:3px}
+[hidden]{display:none!important}
+
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#070a14 center/cover no-repeat}
+.bg i{position:absolute;width:90vmax;height:90vmax;border-radius:50%;will-change:transform,opacity;animation:drift 30s ease-in-out infinite alternate}
+.b1{background:radial-gradient(circle,rgba(255,23,68,.6),transparent 62%);top:-45vmax;left:-35vmax}
+.b2{background:radial-gradient(circle,rgba(41,121,255,.6),transparent 62%);bottom:-45vmax;right:-35vmax;animation-duration:37s;animation-delay:-9s}
+.b3{background:radial-gradient(circle,rgba(255,214,0,.5),transparent 62%);width:70vmax;height:70vmax;top:15%;left:35%;animation-duration:43s;animation-delay:-17s}
+.b4{background:radial-gradient(circle,rgba(168,85,247,.55),transparent 62%);width:70vmax;height:70vmax;top:40%;left:-40vmax;animation-duration:33s;animation-delay:-5s}
+@keyframes drift{0%{transform:translate3d(0,0,0) scale(1);opacity:.3}50%{transform:translate3d(12vmax,-8vmax,0) scale(1.15);opacity:.95}100%{transform:translate3d(-8vmax,10vmax,0) scale(.95);opacity:.4}}
+.bg.still i{animation:none;opacity:.6}
+.bg.img i{display:none}.bg.img::after{content:"";position:absolute;inset:0;background:rgba(7,10,20,.55)}
+@media (max-width:700px){.bg i{animation-duration:55s}.b3,.b4{display:none}}
+body.playing *{animation-play-state:paused!important}
+
+.wrap{max-width:540px;margin:0 auto;padding:0 14px calc(28px + env(safe-area-inset-bottom))}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:calc(12px + env(safe-area-inset-top)) 0 12px}
+.grow{flex:1}
+.ib{height:46px;min-width:46px;padding:0 12px;border:1px solid var(--edge);border-radius:16px;background:var(--glass);box-shadow:var(--clay);display:grid;place-items:center;cursor:pointer;transition:transform .2s}
+.ib:active{transform:scale(.92)}
+select.ib{appearance:none;padding:0 14px;font-weight:600;max-width:140px;cursor:pointer}
+select.ib option{background:var(--field);color:var(--txt)}
+@keyframes pop{from{opacity:0;transform:translateY(-8px) scale(.96)}}
+.clay{background:var(--glass);border:1px solid var(--edge);border-radius:28px;box-shadow:var(--clay);padding:18px;margin-bottom:18px;}
+h2{font-size:17px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--edge),transparent)}
+.small{color:var(--mut);font-size:13px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+
+.head{text-align:center;padding-top:26px}
+.logo{will-change:transform;width:104px;height:104px;margin:0 auto 14px;border-radius:50%;padding:5px;background:conic-gradient(#ff1744,#ffd600,#2979ff,#a855f7,#ff1744);animation:spin 5s linear infinite;box-shadow:0 0 28px rgba(168,85,247,.55),0 0 60px rgba(41,121,255,.35),inset 0 0 12px rgba(255,255,255,.4)}
+.logo>div{width:100%;height:100%;border-radius:50%;background:var(--field);display:grid;place-items:center;overflow:hidden;animation:spin 5s linear infinite reverse;color:#fff}
+.logo svg{width:42px;height:42px}.logo img{width:100%;height:100%;object-fit:cover}
+@keyframes spin{to{transform:rotate(360deg)}}
+h1{margin:0;font-size:clamp(34px,9vw,44px);font-weight:900;letter-spacing:-1px;background:linear-gradient(90deg,#ff1744,#ffd600,#22d3ee,#a855f7,#ff1744);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+@keyframes flow{to{background-position:300% 0}}
+.sub{color:var(--mut);margin:6px 0 18px}
+.social{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.social a{position:relative;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(0,0,0,.35)),var(--c);box-shadow:var(--clay);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.social a::before{content:"";position:absolute;inset:-6px;border-radius:50%;background:radial-gradient(circle,var(--c) 35%,transparent 72%);opacity:0;z-index:-1;transition:opacity .3s,transform .3s;transform:scale(.7)}
+.social a:hover,.social a:focus-visible,.social a:active{transform:translateY(-9px) scale(1.06)}
+.social a:hover::before,.social a:focus-visible::before,.social a:active::before{opacity:.95;transform:scale(1.15)}
+.s-whatsapp{--c:#25d366}.s-telegram{--c:#2aabee}.s-tiktok{--c:#fe2c55}.s-instagram{--c:#e1306c}
+
+.scard{padding:16px;border-radius:22px;background:var(--field);box-shadow:var(--inset);border:1px solid transparent;margin-bottom:14px;transition:.5s cubic-bezier(.3,1.4,.5,1)}
+.scard.active{border-color:var(--c1);box-shadow:0 0 24px rgba(34,211,238,.35),var(--inset);transform:scale(1.02);background:linear-gradient(135deg,rgba(34,211,238,.14),rgba(168,85,247,.16)),var(--field);animation:liquid .8s}
+@keyframes liquid{0%{border-radius:22px}30%{border-radius:40px 18px 38px 20px}60%{border-radius:18px 36px 20px 40px}100%{border-radius:22px}}
+.scard b{font-size:20px}
+.chip{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.08);color:var(--mut)}
+.chip.on{background:rgba(52,211,153,.18);color:var(--g)}.chip.off{background:rgba(251,59,92,.18);color:var(--r)}
+.ready{color:var(--g);font-size:14px;font-weight:600;margin-top:8px;min-height:0}
+.bar{height:9px;border-radius:9px;background:rgba(127,140,180,.22);overflow:hidden;margin:12px 0 8px}
+.bar i{display:block;height:100%;width:var(--p,0%);background:var(--bc,var(--g));border-radius:inherit;box-shadow:0 0 12px var(--bc,var(--g));transition:width .9s cubic-bezier(.3,1,.4,1),background .4s}
+.lv-g{--bc:var(--g)}.lv-b{--bc:var(--b)}.lv-y{--bc:var(--y)}.lv-r{--bc:var(--r)}
+.list{display:grid;gap:10px;margin-top:12px;animation:pop .3s}
+
+.liq{position:relative;overflow:hidden;isolation:isolate;display:block;width:100%;padding:15px 16px;border:1px solid var(--edge);border-radius:22px;cursor:pointer;text-align:center;text-decoration:none;font-weight:700;font-size:16px;
+background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.03));box-shadow:var(--clay),inset 0 1px 1px rgba(255,255,255,.4);transition:transform .25s}
+.liq::before{content:"";position:absolute;z-index:-1;left:var(--x,50%);top:var(--y,50%);width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--f1,#22d3ee),var(--f2,#a855f7) 60%,var(--f3,#f472b6));transform:translate(-50%,-50%) scale(0);transition:transform .8s cubic-bezier(.2,.9,.25,1)}
+.liq.fill::before,.liq.on::before{transform:translate(-50%,-50%) scale(70)}
+.liq.on::before{transition:none}
+.liq:active{transform:scale(.97)}
+.liq:disabled{opacity:.45;cursor:not-allowed}.liq:disabled:active{transform:none}
+.opt{text-align:left}.opt .row{margin-bottom:0}.opt .bar{margin:9px 0 4px}.opt.dis{opacity:.5;cursor:not-allowed}
+.opt .nm{font-size:16px}.opt .small{color:inherit;opacity:.8}
+
+.video-btn{display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,rgba(34,211,238,.2),rgba(168,85,247,.2));color:var(--txt)}
+.video-btn svg{width:22px;height:22px;fill:currentColor;stroke:none}
+.vbox{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;margin-top:12px;box-shadow:var(--inset)}
+.vbox video{width:100%;height:100%;border:0}
+
+.why-box{margin-top:16px;padding:14px;border-radius:16px;background:var(--field);box-shadow:var(--inset)}
+.why-box h3{font-size:15px;margin:0 0 8px;color:var(--c1)}
+.features-title{font-size:13px;font-weight:700;color:var(--mut);margin:0 0 6px}
+.features-list{margin:0;padding-left:18px;font-size:13px;color:var(--mut);line-height:1.6}
+.features-list li{margin-bottom:3px}
+
+input{width:100%;padding:17px 16px;font-size:18px;letter-spacing:.5px;color:var(--txt);background:var(--field);border:1px solid transparent;border-radius:20px;outline:0;box-shadow:var(--inset);transition:.3s}
+input:focus{border-color:var(--c1);box-shadow:var(--inset),0 0 18px rgba(34,211,238,.35)}
+input::placeholder{color:var(--mut);opacity:.55}
+.go{margin-top:14px;padding:16px;font-size:17px;color:#fff;--f1:#ff1744;--f2:#a855f7;--f3:#2979ff;background:linear-gradient(120deg,rgba(255,23,68,.55),rgba(168,85,247,.55),rgba(41,121,255,.55))}
+.go:disabled{animation:none;background:var(--glass)}
+.dots{display:none;gap:7px;justify-content:center}.dots i{width:9px;height:9px;border-radius:50%;background:#fff;animation:bounce 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes bounce{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-9px)}}
+.go.loading .lbl{display:none}.go.loading .dots{display:flex}
+.go.loading::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.35) 50%,transparent 80%);animation:sweep 1.2s linear infinite}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+#msg{margin-top:12px;font-size:14px;min-height:20px;color:var(--mut)}#msg.err{color:var(--r)}
+
+.glass{background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.04));text-align:center;animation:pop .5s}
+.bar.t{margin:10px 0 4px}.bar.t i{width:100%;--bc:var(--c1)}
+#code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(30px,9vw,40px);font-weight:800;letter-spacing:5px;margin:14px 0;background:linear-gradient(90deg,#22d3ee,#a855f7,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent;transition:.6s}
+.glass.expired #code{filter:blur(7px);opacity:.35}.glass.expired #copy{pointer-events:none;opacity:.4}
+#copy{margin-top:0}#copy.glow{animation:cglow .9s}
+@keyframes cglow{30%{box-shadow:0 0 0 4px rgba(34,211,238,.5),0 0 40px 10px rgba(34,211,238,.75),var(--clay);transform:scale(1.04)}}
+
+.drawer{position:fixed;z-index:50;top:0;bottom:0;left:0;width:min(88vw,370px);padding:calc(16px + env(safe-area-inset-top)) 16px 20px;overflow-y:auto;background:rgba(12,17,34,.97);will-change:transform;border-right:1px solid var(--edge);box-shadow:20px 0 50px rgba(0,0,0,.4);transform:translateX(-105%);transition:transform .45s cubic-bezier(.2,.85,.25,1)}
+.drawer.open{transform:none}
+.dh{font-size:22px;background:linear-gradient(90deg,#22d3ee,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.scrim{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .35s}.scrim.show{opacity:1;pointer-events:auto}
+details{margin-top:14px;padding:14px;border-radius:20px;background:var(--field);box-shadow:var(--inset)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"＋";transition:transform .3s}details[open] summary::after{transform:rotate(45deg)}
+details ol{margin:12px 0 0;padding-left:20px;line-height:1.7;color:var(--mut);font-size:14px}
+details p{margin:10px 0 0;color:var(--mut);font-size:14px;line-height:1.6}details p b{color:var(--txt)}
+#contact{margin-top:16px}
+
+.foot{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:6px;font-weight:800;letter-spacing:.5px}
+#foot{background:linear-gradient(90deg,#ff1744,#ffd600,#22d3ee,#a855f7,#ff1744);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 5s linear infinite}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--c1);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.45}}
+#toast{position:fixed;z-index:60;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,100px);opacity:0;transition:.4s cubic-bezier(.3,1.5,.5,1);padding:13px 22px;border-radius:20px;font-weight:700;color:#fff;background:linear-gradient(120deg,#0ea5a5,#7c3aed);box-shadow:var(--clay),0 0 24px rgba(124,58,237,.5);max-width:90vw;text-align:center}
+#toast.show{transform:translate(-50%,0);opacity:1}
+@media (min-width:900px){.wrap{max-width:560px}.clay{padding:22px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
+
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i></div>
+
+<div class="wrap">
+  <header class="top">
+    <button id="menuBtn" class="ib" aria-label="Menu" aria-expanded="false" aria-controls="drawer">
+      <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <span class="grow"></span>
+    <select id="lang" class="ib" aria-label="Language"></select>
+  </header>
+
+  <main>
+    <section class="clay head">
+      <div class="logo"><div id="logo"></div></div>
+      <h1 id="name">SPARROWxTAIMOR-MD</h1>
+      <p class="sub" data-i="tag"></p>
+      <div class="social" id="social"></div>
+    </section>
+
+    <section class="clay">
+      <h2 data-i="srv"></h2>
+      <div id="card" class="scard">
+        <div class="row"><b id="sname"></b><span id="chip" class="chip"></span></div>
+        <div class="bar"><i id="sbar"></i></div>
+        <div class="row small"><span id="sinfo"></span><span id="spct"></span></div>
+        <div id="ready" class="ready"></div>
+      </div>
+      <button id="pick" class="liq" aria-expanded="false"><span data-i="pick"></span></button>
+      <div id="menu" class="list" hidden></div>
+    </section>
+
+    <!-- Video / How to Connect Button Section -->
+    <section class="clay" id="vsec" hidden>
+      <button id="vBtn" class="liq video-btn">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        <span data-i="guide">How to Connect Bot</span>
+      </button>
+      <div id="vbox" class="vbox" hidden></div>
+    </section>
+
+    <section class="clay">
+      <h2 data-i="num"></h2>
+      <input id="num" type="tel" inputmode="numeric" autocomplete="tel" aria-label="WhatsApp">
+      <div class="small" data-i="hint"></div>
+      
+      <!-- Why are you connecting my bot? & Features -->
+      <div class="why-box">
+        <h3 data-i="whyConnect">Why are you connecting my bot?</h3>
+        <p class="features-title" data-i="featuresTitle">Why You Connect Our Bot</p>
+        <ul class="features-list">
+          <li data-i="f1">Auto React & Auto Sticker React</li>
+          <li data-i="f2">Media Downloader (YouTube, TikTok, etc.)</li>
+          <li data-i="f3">View Once Media Extract</li>
+          <li data-i="f4">Group Management & Group Protection</li>
+          <li data-i="f5">Exclusive Owner Features</li>
+        </ul>
+      </div>
+
+      <button id="gen" class="liq go" disabled><span class="lbl" data-i="gen"></span><span class="dots"><i></i><i></i><i></i></span></button>
+      <div id="msg" role="status"></div>
+    </section>
+
+    <section class="clay glass" id="codeBox" hidden>
+      <div class="row small"><span><span data-i="left"></span> <b id="tleft">00:30</b></span><span data-i="ok"></span></div>
+      <div class="bar t"><i id="tbar"></i></div>
+      <div id="code"></div>
+      <button id="copy" class="liq go"><span data-i="copy"></span></button>
+    </section>
+
+    <footer class="foot"><span class="pulse"></span><span id="foot"></span></footer>
+  </main>
+</div>
+
+<aside id="drawer" class="drawer" aria-hidden="true" inert>
+  <div class="row"><b class="dh" id="dname"></b><button id="close" class="ib" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <details open><summary data-i="guide"></summary><ol id="steps"></ol></details>
+  <details><summary data-i="faq"></summary><div id="faqs"></div></details>
+  <a id="contact" class="liq" target="_blank" rel="noopener" hidden><span data-i="contact"></span></a>
+</aside>
+<div id="scrim" class="scrim"></div>
+<div id="toast" role="status"></div>
+
+<script>
+// config.js — apni site ki settings (sirf yehi file badalni hai)
+const SITE = {
+  name: '𝐒𝐏𝐀𝐑𝐑𝐎𝐖 𝒙 𝐓𝐀𝐈𝐌𝐎𝐎𝐑 𝐌𝐃',
+  logoUrl: 'https://i.postimg.cc/jdc7Gpp4/file-000000004ad881f8b1a29c4e30fde82d.png',
+  logoText: '',
+  social: {               // jis ka link khali hoga uska icon nahi dikhega
+    whatsapp: 'https://whatsapp.com/channel/0029VbDUVwDJ3jurdZQ8fZ17',
+    telegram: 'https://t.me/sparrowchanel',
+    tiktok: 'https://www.tiktok.com/@sparrow.drinda.47?_r=1&_t=ZS-9C3OCtxQxPw',
+    instagram: '',
+  },
+  contact: '',            // "Contact Us" ka link (khali = pehla social link)
+  bgImage: '',            // WALLPAPER ka link (jpg/webp). Dena par animation band, web bilkul halki
+  animatedBg: true,       // false = background static rang (animation band)
+  video: 'https://files.catbox.moe/f8005v.mp4',              // catbox direct video / YouTube / TikTok link (khali = video nahi)
+  videoPoster: '',        // video box ki cover image (khali = rangeen gradient)
+  footer: 'POWDERED BY : •𝐒𝐏𝐀𝐑𝐑𝐎𝐖 𝒙 𝐓𝐀𝐈𝐌𝐎𝐎𝐑 𝐌𝐃•',
+};
+
+
+const LANGS = [['en', 'English']];
+const STR = { en: {
+  tag:'WhatsApp MD Bot Pairing', srv:'Available Servers', pick:'Choose a server',
+  guide:'How to Connect Bot', num:'WhatsApp Number', hint:'Enter your number with country code, numbers only.',
+  whyConnect:'Why are you connecting my bot?', featuresTitle:'Bot Features',
+  f1:'Auto React & Auto Sticker React', f2:'Media Downloader (YouTube, TikTok, etc.)',
+  f3:'View Once Media Extract', f4:'Group Management & Group Protection',
+  f5:'Exclusive Owner Features', gen:'Generate Pairing Code', left:'Time left:',
+  ok:'Pairing code generated', copy:'Copy Code', contact:'Contact Us', faq:'Frequently Asked Questions',
+  g:'Open WhatsApp on your phone|Go to Linked devices|Choose Link a device|Enter the pairing code shown here',
+  faq1:'Which number should I enter?', a1:'Enter your WhatsApp number with its country code.',
+  faq2:'Why is no server available?', a2:'The bot server may be offline or unavailable.',
+  faq3:'Where do I enter the code?', a3:'Use the Linked devices section in WhatsApp.',
+  faq4:'Why did the code expire?', a4:'Generate a new code and use it promptly.',
+  on:'Online', off:'Offline', full:'Full', none:'No server selected', ready:'Ready',
+  act:'Selected {n}', e1:'Please select an available server.',
+  e2:'Enter a valid phone number with country code (8–15 digits).',
+  e3:'This WhatsApp account is already connected.',
+  e4:'Could not generate a pairing code. Check the bot server and try again.',
+  exp:'Pairing code expired. Generate a new one.', wait:'Please wait while the pairing code is generated.',
+  done:'Copied successfully'
+}};
+
+'use strict';
+const $ = (id) => document.getElementById(id);
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+
+let lang = store.get('lang') || 'en';
+const t = (k) => STR[lang]?.[k] ?? STR.en[k] ?? k;
+function applyLang(l) {
+  lang = STR[l] ? l : 'en'; store.set('lang', lang); document.documentElement.lang = lang === 'ur' ? 'ur-Latn' : lang;
+  document.querySelectorAll('[data-i]').forEach((e) => { e.textContent = t(e.dataset.i); });
+  $('steps').replaceChildren(...t('g').split('|').map((s) => Object.assign(document.createElement('li'), { textContent: s })));
+  $('faqs').replaceChildren(...[1, 2, 3, 4].map((n) => {
+    const d = document.createElement('details'), s = document.createElement('summary'), p = document.createElement('p');
+    s.textContent = t('faq' + n); p.textContent = t('a' + n); d.append(s, p); return d;
+  }));
+  render();
+}
+LANGS.forEach(([c, n]) => $('lang').append(new Option(n, c)));
+$('lang').onchange = (e) => applyLang(e.target.value);
+
+const BOLT = '<svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>';
+const ICONS = {
+  whatsapp: '<path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.5L3 21z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1.2-1.2-1.8-1-.8.7a4 4 0 0 1-1.9-1.9l.7-.8-1-1.8z"/>',
+  telegram: '<path d="M21.5 3.5 2.8 10.7l5 1.8 1.8 5.5 2.6-2.8 4.7 3.5z"/><path d="M7.8 12.5 21.5 3.5"/>',
+  tiktok: '<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.3 2.5 2 4.2 4.5 4.5"/>',
+  instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/>',
+};
+function setupSite() {
+  $('name').textContent = $('dname').textContent = SITE.name; $('foot').textContent = SITE.footer;
+  
+  const logoDiv = $('logo');
+  if (SITE.logoUrl) {
+    logoDiv.replaceChildren(Object.assign(new Image(), { src: SITE.logoUrl, alt: '' }));
+  } else if (SITE.logoText) {
+    logoDiv.innerHTML = `<span style="font-size:26px; font-weight:900; background:linear-gradient(90deg,#ff1744,#ffd600,#22d3ee,#a855f7); -webkit-background-clip:text; background-clip:text; color:transparent;">${SITE.logoText}</span>`;
+  } else {
+    logoDiv.innerHTML = BOLT;
+  }
+
+  for (const [k, url] of Object.entries(SITE.social)) {
+    if (!url) continue;
+    const a = Object.assign(document.createElement('a'), { href: url, target: '_blank', rel: 'noopener', className: 's-' + k });
+    a.setAttribute('aria-label', k); a.innerHTML = `<svg viewBox="0 0 24 24">${ICONS[k]}</svg>`; $('social').append(a);
+  }
+  const c = SITE.contact || Object.values(SITE.social).find(Boolean);
+  if (c) { $('contact').href = c; $('contact').hidden = false; }
+  const bg = document.querySelector('.bg');
+  if (SITE.bgImage) { bg.classList.add('img'); bg.style.backgroundImage = `url("${encodeURI(SITE.bgImage)}")`; }
+  else if (SITE.animatedBg === false) bg.classList.add('still');
+  setupVideo((SITE.video || '').trim());
+}
+
+function setupVideo(u) {
+  if (!u) return;
+  $('vsec').hidden = false;
+  const yt = u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/|embed\/))([\w-]{11})/), tk = u.match(/tiktok\.com\/.*video\/(\d+)/);
+  
+  const play = () => {
+    if (/\.(mp4|webm|mov|m4v|ogg)(\?|$)/i.test(u) || /catbox\.moe/i.test(u)) {
+      const vbox = $('vbox');
+      vbox.hidden = false;
+      if (vbox.classList.contains('live')) return;
+      const el = Object.assign(document.createElement('video'), { src: u, controls: true, autoplay: true, playsInline: true, preload: 'auto' });
+      el.addEventListener('play', () => document.body.classList.add('playing'));
+      ['pause', 'ended'].forEach((ev) => el.addEventListener(ev, () => document.body.classList.remove('playing')));
+      vbox.classList.add('live'); vbox.replaceChildren(el);
+    } else {
+      window.open(u, '_blank', 'noopener');
+    }
+  };
+  $('vBtn').onclick = play;
+}
+
+function drawer(open) {
+  $('drawer').classList.toggle('open', open); $('scrim').classList.toggle('show', open);
+  $('drawer').inert = !open; $('drawer').setAttribute('aria-hidden', String(!open)); $('menuBtn').setAttribute('aria-expanded', String(open));
+  document.body.style.overflow = open ? 'hidden' : ''; (open ? $('close' ) : $('menuBtn')).focus();
+}
+$('menuBtn').onclick = () => drawer(true); $('close').onclick = $('scrim').onclick = () => drawer(false);
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') drawer(false); });
+
+let servers = [], selected = null; const state = {};
+const usable = (id) => !!state[id]?.online && !state[id]?.full;
+const pct = (st) => (st?.online && st.limit ? Math.min(100, Math.round((st.count / st.limit) * 100)) : 0);
+const level = (p) => (p >= 100 ? 'lv-r' : p >= 70 ? 'lv-y' : p >= 40 ? 'lv-b' : 'lv-g');
+const statusText = (st) => (!st ? '…' : !st.online ? t('off') : st.full ? `100% ${t('full')}` : `${pct(st)}%`);
+
+function fillBar(bar, st) { bar.style.setProperty('--p', pct(st) + '%'); bar.parentElement.className = 'bar ' + (st?.online ? level(pct(st)) : ''); }
+
+function render() {
+  const menu = $('menu'); menu.replaceChildren();
+  for (const s of servers) {
+    const st = state[s.id], b = document.createElement('button');
+    b.className = 'liq opt' + (usable(s.id) ? '' : ' dis') + (selected === s.id ? ' on' : ''); b.disabled = !usable(s.id);
+    b.innerHTML = '<div class="row"><b class="nm"></b><span class="small"></span></div><div class="bar"><i></i></div>';
+    b.querySelector('.nm').textContent = s.name; b.querySelector('.small').textContent = (st?.online ? t('on') + ' · ' : '') + statusText(st);
+    fillBar(b.querySelector('i'), st); b.onpointerdown = (e) => ripple(b, e); b.onclick = () => setTimeout(() => choose(s.id), reduced ? 0 : 520);
+    menu.append(b);
+  }
+  if (selected && !usable(selected)) selected = null;
+  const s = servers.find((x) => x.id === selected), st = s && state[s.id];
+  $('card').classList.toggle('active', !!s);
+  $('sname').textContent = s ? s.name : t('none');
+  $('chip').textContent = s ? t('on') : ''; $('chip').className = 'chip' + (s ? ' on' : '');
+  $('sinfo').textContent = s ? `${st.count} / ${st.limit}` : ''; $('spct').textContent = s ? statusText(st) : '';
+  fillBar($('sbar'), s ? st : null); $('ready').textContent = s ? t('ready') : '';
+  $('gen').disabled = !s || busy;
+}
+function ripple(b, e) { const r = b.getBoundingClientRect(); b.style.setProperty('--x', e.clientX - r.left + 'px'); b.style.setProperty('--y', e.clientY - r.top + 'px'); b.classList.add('fill'); }
+let tt;
+function toast(m) { const e = $('toast'); e.textContent = m; e.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => e.classList.remove('show'), 2400); }
+function choose(id) { selected = id; $('menu').hidden = true; $('pick').setAttribute('aria-expanded', 'false'); render(); toast(t('act').replace('{n}', servers.find((s) => s.id === id).name)); }
+$('pick').onpointerdown = (e) => { ripple($('pick'), e); setTimeout(() => $('pick').classList.remove('fill'), 900); };
+$('pick').onclick = () => { const h = $('menu').hidden; $('menu').hidden = !h; $('pick').setAttribute('aria-expanded', String(h)); };
+
+async function pingAll() {
+  await Promise.all(servers.map(async (s) => {
+    try { state[s.id] = await (await fetch('/api/ping?url=' + encodeURIComponent(s.url))).json(); } catch { state[s.id] = { online: false }; }
+  }));
+  render();
+}
+
+const PH = '923001234567', num = $('num'); let pi = 0, pd = 1;
+num.placeholder = PH;
+if (!reduced) setInterval(() => {
+  if (num.value) return;
+  pi += pd; if (pi >= PH.length + 8) pd = -1; if (pi <= -3) pd = 1;
+  num.placeholder = PH.slice(0, Math.max(0, Math.min(pi, PH.length))) || '\u200b';
+}, 150);
+
+const codeBox = $('codeBox'); let busy = false, expired = false, tid, current = '';
+const setMsg = (m, err) => { $('msg').textContent = m; $('msg').className = err ? 'err' : ''; };
+
+function startTimer() {
+  clearInterval(tid); expired = false; codeBox.classList.remove('expired'); $('copy').disabled = false;
+  const end = Date.now() + 30000;
+  const tick = () => {
+    const left = Math.max(0, end - Date.now());
+    $('tleft').textContent = '00:' + String(Math.ceil(left / 1000)).padStart(2, '0'); $('tbar').style.setProperty('--p', left / 300 + '%');
+    if (!left) { clearInterval(tid); expired = true; codeBox.classList.add('expired'); setMsg(t('exp'), true); }
+  };
+  tick(); tid = setInterval(tick, 250);
+}
+
+$('gen').onpointerdown = (e) => { ripple($('gen'), e); setTimeout(() => $('gen').classList.remove('fill'), 700); };
+$('gen').onclick = async () => {
+  const number = num.value.replace(/\D/g, ''), srv = servers.find((s) => s.id === selected);
+  if (!srv) return setMsg(t('e1'), true);
+  if (!/^\d{8,15}$/.test(number)) return setMsg(t('e2'), true);
+  busy = true; $('gen').classList.add('loading'); $('gen').disabled = true; clearInterval(tid); codeBox.hidden = true; setMsg(t('wait'));
+  try {
+    const d = await (await fetch(`/api/pair?number=${number}&serverUrl=${encodeURIComponent(srv.url)}`)).json();
+    if (d.code) {
+      current = d.formatted || d.code; $('code').textContent = current; codeBox.hidden = false; setMsg(''); startTimer();
+      codeBox.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' });
+    } else if (d.state === 'already_connected') setMsg(t('e3'));
+    else setMsg(d.message || d.error || t('e4'), true);
+  } catch { setMsg(t('e4'), true); }
+  busy = false; $('gen').classList.remove('loading'); render(); pingAll();
+};
+
+$('copy').onclick = async () => {
+  if (expired) return;
+  try { await navigator.clipboard.writeText(current); }
+  catch { const a = Object.assign(document.createElement('textarea'), { value: current }); document.body.append(a); a.select(); document.execCommand('copy'); a.remove(); }
+  $('copy').classList.remove('glow'); void $('copy').offsetWidth; $('copy').classList.add('glow'); toast('✅ ' + t('done'));
+};
+
+(async function init() {
+  setupSite(); $('lang').value = STR[lang] ? lang : 'en'; applyLang(lang);
+  try { servers = await (await fetch('/api/servers')).json(); } catch { $('sname').textContent = '⚠'; return; }
+  render(); await pingAll(); setInterval(pingAll, 20000);
+})();
+
+</script>
+</body>
+</html>
